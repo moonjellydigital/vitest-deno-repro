@@ -1,0 +1,9 @@
+{
+  "name": "vitest-deno-repro",
+  "scripts": {
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "vitest": "4.0.5"
+  }
+}
